@@ -6,7 +6,7 @@
 - `gaps.md`：CAICP 逐条对照结果（完全没讲 / 只提过 / 讲了但口径不同）
 - `gaps-noai.md`：NOAI 逐条对照结果
 - `notes/`：按难度排列的 10 份补课讲义（索引见 `notes/README.md`），覆盖三份考纲的缺口
-- 每条标了大纲编号（见 `CAICP&NOAI/outline-j.md`、`outline-s.md`、`outline-noai.md`）
+- 每条标了大纲编号（见 `NOAI/outline-j.md`、`outline-s.md`、`outline-noai.md`）
 
 判断标准：
 - **没讲**：d2l 讲义与题目里找不到对应内容

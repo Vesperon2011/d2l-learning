@@ -19,7 +19,7 @@ NOAI 的大纲见 [`outline-noai.md`](outline-noai.md)，与 d2l 的差距和补
 
 **目标线（一等奖水平）**：第一轮（NOAI）≥ 85 / 100，第二轮 ≥ 110 / 150。
 
-难度按成绩递进（5 档，规则见 `CAICP&NOAI/scores.md`）：连续两次高出目标线 5 分以上升一档，
+难度按成绩递进（5 档，规则见 `NOAI/scores.md`）：连续两次高出目标线 5 分以上升一档，
 低于目标线则保持或降档。
 
 ## 每日一组是什么
@@ -35,7 +35,7 @@ NOAI 的大纲见 [`outline-noai.md`](outline-noai.md)，与 d2l 的差距和补
 ## 目录
 
 ```
-CAICP&NOAI/
+NOAI/
   README.md        本文件
   format.md        CAICP 题型规范与出题纪律
   outline-j.md     J 级考纲条目（编号）
