@@ -55,6 +55,10 @@
 | 编号 | 内容 | 结论 |
 |---|---|---|
 | ND-01 | PyTorch 基础 | d2l 覆盖（B06–B08） |
+|  D 区开头 | **scikit-learn 工具包**基本应用 | **没讲**（d2l 用 torch；sklearn 训练/评估流程要补） |
+| ND-02 | 混合精度训练基础配置 | **没讲**（B14 只讲设备迁移） |
+| ND-08 | OpenCV 实验 | **没讲**（B27 未学，且 d2l 不教 OpenCV） |
+| ND-10 | Qwen 本地部署、OpenRouter API 调用 | **没讲**（B28 只讲原理） |
 | ND-02 | CPU/GPU、设备迁移、混合精度 | 部分：B14 有 GPU，混合精度没讲 |
 | ND-03 | Xavier、He 初始化 | 部分：B11 有 Xavier，He 没讲 |
 | ND-04 | 批量归一化 | d2l 覆盖（B18，未学） |
