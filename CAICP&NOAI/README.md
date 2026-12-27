@@ -2,7 +2,7 @@
 
 **当前阶段（2026-12-27 起）：NOAI 2027 备考。** CAICP-J 两轮均已过一等奖线（第一轮 95/100、第二轮 131.75/150），CAICP 阶段结束；之前做过的卷子已清理，只保留错题本 [`mistakes.md`](mistakes.md)、复习资料 [`review.md`](review.md)、成绩 [`scores.md`](scores.md) 与覆盖/大纲文件（git 历史仍可找回）。
 
-NOAI 的大纲见 [`outline-noai.md`](outline-noai.md)，与 d2l 的差距和补课优先级见 [`learning/gaps-noai.md`](learning/gaps-noai.md)，题型见 [`format-noai.md`](format-noai.md)，2026 真题任务题面整理见 [`learning/noai-2026-tasks.md`](learning/noai-2026-tasks.md) 与 [`learning/apoai-2026-tasks.md`](learning/apoai-2026-tasks.md)。
+NOAI 的大纲见 [`outline-noai.md`](outline-noai.md)，与 d2l 的差距和补课优先级见 [`learning/gaps-noai.md`](learning/gaps-noai.md)，题型见 [`format-noai.md`](format-noai.md)，2026 真题任务题面整理见 [`learning/noai-2026-tasks.md`](learning/noai-2026-tasks.md) 与 [`learning/apoai-2026-tasks.md`](learning/apoai-2026-tasks.md)；2024–2026 第一轮真题与原卷分析见 [`learning/noai-past/`](learning/noai-past/) 与 [`learning/noai-past-analysis.md`](learning/noai-past-analysis.md)。
 
 测试完全仿照官方真题的形式，题目原创，不抄真题原文。
 
