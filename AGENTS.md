@@ -410,7 +410,7 @@ Day 7 回看仍答对才移出；回看里核心点答错要按规则降级。**
 1. 写 `log/` 文件，其中包含"用时对比"一节
 2. 更新 `PROGRESS.md`（状态、掌握度、错题本、复习队列、节奏表）
 3. `git add` + `git commit`，提交信息格式 `log(<单元>): <结果> <一句话>`
-4. `git push origin main`。仓库在 <https://github.com/deliya2011/d2l-learning>（暂为私有）。
+4. `git push origin main`。仓库在 <https://github.com/Vesperon2011/d2l-learning>（暂为私有）。
    **凡改动了仓库文件（含讲义、题、工具、日志），提交后直接推送，不必再问学习者**
    （2026-10-16 学习者定下的规则）。不要索要凭据。
    本机直连 github.com 不通，需经本机代理；代理已固定在全局配置里，直接 `git push` 即可。
