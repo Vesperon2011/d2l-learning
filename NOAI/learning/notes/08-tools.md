@@ -1,6 +1,6 @@
 # 模块 08：工具库 NumPy / Pandas / Matplotlib / sklearn
 
-> 难度 ★★　覆盖：S2-07–11、NC-01–04、NA-05　建议 60 分钟
+> 难度 ★★　覆盖：NC-01–04、NA-05、ND-01　建议 60 分钟
 
 d2l 用 torch，但考纲（尤其 NOAI C 区）要 NumPy/Pandas/Matplotlib/sklearn。这一份给最小可用集。
 
