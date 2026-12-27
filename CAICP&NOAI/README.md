@@ -1,9 +1,8 @@
 # CAICP & NOAI 模拟测试
 
-目标是准备两套认证：
+**当前阶段（2026-12-27 起）：NOAI 2027 备考。** CAICP-J 两轮均已过一等奖线（第一轮 95/100、第二轮 131.75/150），CAICP 阶段结束；之前做过的卷子已清理，只保留错题本 [`mistakes.md`](mistakes.md)、复习资料 [`review.md`](review.md)、成绩 [`scores.md`](scores.md) 与覆盖/大纲文件（git 历史仍可找回）。
 
-- **CAICP**（入门级 J / 进阶级 S）：从 2026-11-14 起每日一组，按下面的日程执行
-- **NOAI**（NOAIP 省选 / NOAI 中国站）：大纲已整合，**等 d2l 学习进度差不多时再出题**
+NOAI 的大纲见 [`outline-noai.md`](outline-noai.md)，与 d2l 的差距和补课优先级见 [`learning/gaps-noai.md`](learning/gaps-noai.md)，题型见 [`format-noai.md`](format-noai.md)。
 
 测试完全仿照官方真题的形式，题目原创，不抄真题原文。
 
@@ -45,9 +44,9 @@ CAICP&NOAI/
   format-noai.md   NOAI 题型与出题时机
   coverage.md      覆盖矩阵：考纲条目 → 日期与题号
   learning/        与 d2l 的差距清单（CAICP 与 NOAI 各一份）
-  daily/
-    2026-11-14/
-      round1.md         第一轮试卷
+  review.md        复习资料（问过 + 错过）
+  mistakes.md      错题本
+  learning/        NOAI 差距清单、笔记
       round2.md         第二轮试卷
       topics-round1.md  第一轮知识点清单（先复习再做）
       topics-round2.md  第二轮知识点清单

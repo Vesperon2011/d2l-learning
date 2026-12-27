@@ -45,6 +45,16 @@
 - 目的：跨章检索 + 从零写完整程序（现有代码题都是分章的，缺这一环）
 - 不替代每日模拟赛：模拟赛练考试形式，综合卷练整合
 
+## 3.6 当前阶段：NOAI 2027（2026-12-27 定）
+
+CAICP-J 两轮结束（第一轮 95/100、第二轮 131.75/150，均过一等奖线），阶段性目标转为 **NOAI 2027**：
+
+- **第一轮（NOAIP 省选，纸笔）**：A 区 Python 基础（含 `os`/`math`/`random`/`sys`、第三方库、排序查找）+ B 区 AI 基础（范式、聚类、降维、强化学习、评估指标、集成学习、AI4S、LLM/Transformer 概念）
+- **第二轮（NOAI 中国站，上机）**：C 区（NumPy/Pandas/Matplotlib、数据清洗、特征工程）+ D 区（PyTorch、CNN/RNN/GAN、NLP、CV、语音、LLM 部署）
+
+与 d2l 的差距、补课优先级见 `CAICP&NOAI/learning/gaps-noai.md`；题型与出卷结构见 `CAICP&NOAI/format-noai.md`。
+备考路线：先补 A 区标准库/排序查找与 B 区高频点 → 出 NOAI 第一轮摸底卷 → 按结果排 B 区讲义与练习 → 第二轮等 d2l 学到 B18/B24 后再铺 C/D 区。
+
 ## 0. 目标与约束
 
 | 项 | 内容 |
