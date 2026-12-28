@@ -35,11 +35,11 @@ class CenteredLayer(nn.Module):
     """
 ```
 
-| 检查 | 期望 |
-|---|---|
-| 是否含参数 | `parameters()` 为空 |
+| 检查                          | 期望                                       |
+| --------------------------- | ---------------------------------------- |
+| 是否含参数                       | `parameters()` 为空                        |
 | `(2, 2)` 输入 `[[1,2],[3,4]]` | 输出全元素均值为 0，且等于 `[[-1.5,-0.5],[0.5,1.5]]` |
-| 放进 `nn.Sequential` 里 | 能正常前向 |
+| 放进 `nn.Sequential` 里        | 能正常前向                                    |
 
 ## T2 含参数的层：`MyDense`
 
@@ -61,7 +61,7 @@ class MyDense(nn.Module):
 | 前向形状 | 输入 `(batch, in_units)` → 输出 `(batch, units)` |
 | 输出非负 | 全 `>= 0`（因为最后有 ReLU）|
 | 在 `state_dict` 里 | 键名 `weight`、`bias` |
-
+t
 **注意 `weight` 的形状**：`(in_units, units)`，因为算的是 `x @ weight`。
 这与 `nn.Linear(in, out).weight` 是 `(out, in)` 相反。
 
