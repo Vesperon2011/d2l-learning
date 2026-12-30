@@ -80,3 +80,4 @@ typst compile b22.typ b22.pdf
 
 生成命令：`typst compile notes/pdf/b13.typ notes/pdf/b13.pdf`（本机 `typst 0.15.1`）。
 | `b14.pdf` / `b14.typ` | B14 自定义层、保存与加载、GPU | 7 | 2026-12-25 |
+| `b15.pdf` / `b15.typ` | B15 卷积与池化 | 9 | 2026-12-30 |
